@@ -19,7 +19,7 @@
     "bn.js": "^5.2.1",
     "dotenv": "^16.4.7",
     "ethers": "^6.13.5",
-    "loom-js": "^1.90.0",
+    "loom-js": "^1.91.0",
     "loom-truffle-provider": "^0.13.0",
     "truffle": "^5.11.5"
   }
